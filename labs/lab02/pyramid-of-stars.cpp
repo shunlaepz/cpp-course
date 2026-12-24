@@ -1,18 +1,30 @@
 #include <iostream>
 using namespace std;
 /*
-    Name: 
+    Name: Shun Lae Pyae Zaw
     Lab No: 2 
     Question No: 5
     file: pyramid-of-stars.cpp
-    Date: 
+    Date: 24/ 12/ 26
 */
 int main() {
     // Number of rows in the pyramid 
     // task 1 Get the number of rows from the user
     int rows {};
+    cout << "Pyramid of stars:" << endl;
+    cout << "How many rows? " << endl;
+    cin >> rows;
+    cout << "Printing pyramid with " << rows << "rows" << endl;
     // task 2 Print the pyramid of stars based on the number of rows
-
+    for (int i = 1; i <= rows; i++) {
+        for (int j = 1; j <= rows - i; j++) {
+            cout << " ";
+        }
+        for (int j = 1; j <= 2 * i - 1; j++) {
+            cout << "*";
+        }
+        cout << endl;
+    }
     /* algorithms:
         1. Loop through each row from 1 to the number of rows.
         2. For each row, print spaces before the asterisks. 
